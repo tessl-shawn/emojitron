@@ -1,0 +1,46 @@
+{
+  "context": "This evaluation assesses how effectively the engineer uses the @emoji-toolkit/combiner package's advanced features to implement the emoji animation framework. The focus is on proper usage of ZWJ manipulation functions, pattern generation utilities, preset sequences, and compositional pattern functions.",
+  "type": "weighted_checklist",
+  "checklist": [
+    {
+      "name": "ZWJ Decomposition",
+      "description": "Uses decomposeZWJ() function to extract component emojis from ZWJ sequences in the extractComponents() implementation",
+      "max_score": 15
+    },
+    {
+      "name": "ZWJ Detection",
+      "description": "Uses isZWJSequence() function to check if an emoji is a ZWJ combination in the isCombination() implementation",
+      "max_score": 10
+    },
+    {
+      "name": "Wave Pattern",
+      "description": "Uses wave() function from the package to create the progression pattern (increasing then decreasing) in createProgression() implementation",
+      "max_score": 20
+    },
+    {
+      "name": "Mirror Pattern",
+      "description": "Uses mirror() function to create the symmetric reflection pattern in createReflection() implementation",
+      "max_score": 15
+    },
+    {
+      "name": "Alternate Pattern",
+      "description": "Uses alternate() function to create the alternating pattern in createAlternation() implementation",
+      "max_score": 15
+    },
+    {
+      "name": "Preset Retrieval",
+      "description": "Uses getPresetSequence() function to retrieve themed emoji sequences by name in getThemedSequence() implementation",
+      "max_score": 10
+    },
+    {
+      "name": "Preset Discovery",
+      "description": "Uses getAvailablePresets() function to list all available theme names in listThemes() implementation",
+      "max_score": 5
+    },
+    {
+      "name": "Frame Composition",
+      "description": "Uses sandwich() or addBorder() functions to create frames with center element and symmetric borders in createFrame() implementation",
+      "max_score": 10
+    }
+  ]
+}
